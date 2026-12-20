@@ -1,0 +1,9 @@
+{
+  "python.terminal.useEnvFile": true,
+  "python-envs.defaultEnvManager": "ms-python.python:pipenv",
+  "code-runner.executorMap": {
+    "python": "$pythonPath -u $fullFileName"
+  },
+  "code-runner.runInTerminal": true,
+  "code-runner.ignoreSelection": true
+}

@@ -1,0 +1,256 @@
+# Artificial Intelligence and Machine Learning Knowledge Base
+
+## 1. What is Artificial Intelligence?
+
+Artificial Intelligence (AI) is a field of computer science focused on developing systems capable of performing tasks that normally require human intelligence. These tasks include reasoning, learning, problem-solving, understanding natural language, and recognizing images.
+
+AI systems can be divided into different categories based on their capabilities and approaches. Modern AI applications include virtual assistants, recommendation systems, autonomous vehicles, and intelligent search engines.
+
+## 2. What is Machine Learning?
+
+Machine Learning (ML) is a subset of Artificial Intelligence that enables computers to learn patterns from data without being explicitly programmed for every possible situation.
+
+Instead of writing specific rules for every scenario, developers provide training data to machine learning algorithms. The algorithms identify patterns and use those patterns to make predictions or decisions.
+
+Common applications include spam detection, fraud detection, recommendation systems, and weather forecasting.
+
+## 3. Types of Machine Learning
+
+There are three major categories of machine learning.
+
+### Supervised Learning
+
+Supervised learning uses labeled training data. Each training example contains input data and its corresponding correct output.
+
+The algorithm learns the relationship between inputs and outputs and uses that knowledge to predict results for new data.
+
+Examples include:
+- Predicting house prices.
+- Classifying emails as spam or legitimate.
+- Predicting customer churn.
+
+Two common supervised learning tasks are classification and regression.
+
+### Unsupervised Learning
+
+Unsupervised learning uses unlabeled data. The algorithm attempts to discover patterns, relationships, or structures without predefined correct answers.
+
+Examples include:
+- Customer segmentation.
+- Grouping similar documents.
+- Discovering patterns in purchasing behavior.
+
+Clustering is a common unsupervised learning technique.
+
+### Reinforcement Learning
+
+Reinforcement learning involves an agent interacting with an environment. The agent performs actions and receives rewards or penalties based on its behavior.
+
+Over time, the agent learns a strategy that maximizes its cumulative reward.
+
+Applications include robotics, game-playing systems, and autonomous control.
+
+## 4. What is Deep Learning?
+
+Deep Learning is a subset of Machine Learning that uses artificial neural networks containing multiple layers.
+
+These networks learn complex patterns from large amounts of data.
+
+Deep learning is commonly used in:
+- Image recognition.
+- Speech recognition.
+- Natural language processing.
+- Generative AI.
+- Autonomous driving.
+
+Deep learning models often require significant computational resources and large datasets.
+
+## 5. What are Neural Networks?
+
+Artificial Neural Networks are computational models inspired by the structure of biological nervous systems.
+
+A neural network typically consists of three types of layers:
+
+### Input Layer
+
+Receives the input features or data.
+
+### Hidden Layers
+
+Process information using weighted connections and activation functions. Multiple hidden layers allow the network to learn complex relationships.
+
+### Output Layer
+
+Produces the final prediction or result.
+
+During training, the network adjusts its weights to reduce prediction errors.
+
+## 6. What are Large Language Models?
+
+Large Language Models (LLMs) are AI models trained on large amounts of text to understand and generate human language.
+
+They are commonly based on the Transformer architecture.
+
+LLMs can perform tasks such as:
+- Answering questions.
+- Summarizing documents.
+- Generating code.
+- Translating languages.
+- Extracting information from text.
+
+Examples include GPT models, Llama, and Gemini.
+
+LLMs generate responses based on learned patterns and the context provided to them. They can sometimes produce incorrect or fabricated information, commonly called hallucinations.
+
+## 7. What is the Transformer Architecture?
+
+The Transformer is a neural network architecture introduced for processing sequential data, especially natural language.
+
+Its major innovation is the attention mechanism, which allows the model to determine relationships between different tokens in an input sequence.
+
+Transformers can process tokens in parallel during training, unlike traditional recurrent neural networks that process sequences step by step.
+
+Important Transformer concepts include:
+- Tokenization.
+- Embeddings.
+- Positional encoding.
+- Self-attention.
+- Multi-head attention.
+- Feed-forward neural networks.
+
+## 8. What are Embeddings?
+
+Embeddings are numerical representations of data, such as words, sentences, images, or documents.
+
+An embedding model converts input data into vectors in a multidimensional numerical space.
+
+For example, a sentence might be represented by a vector containing 384 numerical values.
+
+Semantically similar sentences tend to have vectors that are close to each other in the embedding space.
+
+Embeddings are widely used in semantic search, recommendation systems, clustering, and Retrieval-Augmented Generation.
+
+## 9. What is Cosine Similarity?
+
+Cosine similarity measures the similarity between two vectors by calculating the cosine of the angle between them.
+
+Its formula is:
+
+cosine_similarity(A, B) = (A · B) / (||A|| × ||B||)
+
+The result is generally between -1 and 1.
+
+- A value close to 1 indicates similar vector directions.
+- A value close to 0 indicates approximately orthogonal directions.
+- A value close to -1 indicates opposite directions.
+
+Cosine similarity is commonly used in semantic search to compare query embeddings with document embeddings.
+
+## 10. What is Retrieval-Augmented Generation?
+
+Retrieval-Augmented Generation (RAG) is an architecture that combines information retrieval with Large Language Models.
+
+Instead of relying only on the knowledge learned during training, an LLM receives relevant information retrieved from an external knowledge source.
+
+A typical RAG system contains two major processes:
+
+### Indexing
+
+1. Load documents from different sources.
+2. Split documents into smaller text chunks.
+3. Convert each chunk into an embedding vector.
+4. Store vectors, text, and metadata in a vector database.
+
+### Retrieval and Generation
+
+1. Receive a user question.
+2. Convert the question into an embedding.
+3. Search the vector database for relevant chunks.
+4. Add retrieved information to the LLM prompt.
+5. Generate an answer using the retrieved context.
+
+RAG is useful for building document assistants, enterprise knowledge systems, customer support applications, and specialized question-answering systems.
+
+## 11. What are Vector Databases?
+
+Vector databases are specialized databases designed to store and search numerical vector representations.
+
+They allow applications to find semantically similar information based on vector similarity rather than relying exclusively on exact keyword matches.
+
+Popular vector databases and vector search solutions include:
+
+- Chroma.
+- FAISS.
+- Pinecone.
+- Weaviate.
+- Qdrant.
+
+Vector databases commonly store embeddings alongside original text and metadata.
+
+## 12. What is LangChain?
+
+LangChain is a framework for developing applications powered by language models.
+
+It provides reusable components for connecting LLMs with external data sources, tools, retrievers, prompts, and other application components.
+
+Important LangChain components include:
+
+- Document loaders.
+- Text splitters.
+- Embedding models.
+- Vector stores.
+- Retrievers.
+- Prompt templates.
+- Output parsers.
+- Runnable pipelines.
+
+LangChain Expression Language (LCEL) allows developers to connect components using a pipeline syntax.
+
+The pipe operator passes the output of one component to the next component.
+
+## 13. What is an AI Agent?
+
+An AI agent is a system that uses an AI model to decide how to accomplish a task.
+
+Depending on its design, an agent can interact with external tools, retrieve information, execute operations, and use the results to determine subsequent actions.
+
+Examples of tools include:
+- Web search.
+- Database queries.
+- Calculators.
+- File operations.
+- External APIs.
+
+An agent differs from a basic LLM application because it can select and execute tools as part of its workflow.
+
+## 14. What is Fine-Tuning?
+
+Fine-tuning is the process of taking an already pretrained machine learning model and training it further on a specialized dataset.
+
+The objective is to adapt the model to a particular task, domain, or behavior.
+
+Fine-tuning is different from RAG.
+
+RAG supplies external information to the model at inference time, while fine-tuning changes the model's learned parameters through additional training.
+
+## 15. RAG vs Fine-Tuning
+
+RAG and fine-tuning solve different problems.
+
+RAG is useful when an application needs access to frequently changing information or private documents.
+
+Fine-tuning is useful when a model needs to adapt its behavior, output style, or task-specific capabilities.
+
+They can also be combined in a single AI application.
+
+## 16. What is an API in AI Applications?
+
+An Application Programming Interface (API) allows different software systems to communicate with each other.
+
+AI applications frequently use APIs to send prompts to language models and receive generated responses.
+
+An application can communicate with an LLM provider through HTTP requests.
+
+OpenAI-compatible APIs use a common request format, allowing developers to work with different providers using compatible client libraries.
+
+LangChain's ChatOpenAI integration supports compatible providers through configuration options such as base_url, API key, and model name.
